@@ -1,0 +1,12 @@
+venv
+__pycache__
+model.pickle
+model_state.pkl
+nohup.out
+*.csv
+*.json
+*.webloc
+*.bin
+*.jpg
+*.txt
+*.md
